@@ -1,0 +1,4 @@
+Meu Controle Financeiro
+
+Abra o index.html no navegador (precisa de internet apenas para carregar o Chart.js dos graficos).
+Os dados ficam salvos no localStorage do navegador. Faca backups em Configuracoes.
